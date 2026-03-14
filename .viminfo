@@ -12,7 +12,7 @@
 ~H
 # Command Line History (newest to oldest):
 :wq!
-|2,0,1773482649,,"wq!"
+|2,0,1773483585,,"wq!"
 
 # Search String History (newest to oldest):
 
@@ -25,14 +25,27 @@
 # Registers:
 
 # File marks:
-'0  1  22  ~/backend
-|4,48,1,22,1773482649,"~/backend"
+'0  1  57  ~/app1
+|4,48,1,57,1773483585,"~/app1"
+'1  1  22  ~/backend
+|4,49,1,22,1773482649,"~/backend"
 
 # Jumplist (newest first):
+-'  1  57  ~/app1
+|4,39,1,57,1773483585,"~/app1"
+-'  1  22  ~/backend
+|4,39,1,22,1773482649,"~/backend"
 -'  1  22  ~/backend
 |4,39,1,22,1773482649,"~/backend"
 
 # History of marks within files (newest to oldest):
+
+> ~/app1
+	*	1773483576	0
+	"	1	57
+	^	1	58
+	.	1	57
+	+	1	57
 
 > ~/backend
 	*	1773482620	0
